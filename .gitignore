@@ -1,0 +1,7 @@
+# Source data is reproduced from Kaggle, not stored in the repo
+data/*.csv
+!data/.gitkeep
+
+__pycache__/
+.venv/
+.ipynb_checkpoints/
